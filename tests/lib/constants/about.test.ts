@@ -12,7 +12,7 @@ test("defines the map note and personal introduction", () => {
 
 test("resolves the public email and X destinations", () => {
   expect(about.contacts.email?.text).toBe("Email");
-  expect(about.contacts.email?.href).toBe("mailto:yuan.enkng@gmail.com");
+  expect(about.contacts.email?.href).toBe("mailto:hey@enkyuan.me");
   expect(about.contacts.x?.text).toBe("Twitter");
   expect(about.contacts.x?.href).toBe("https://twitter.com/enkyuan");
 });

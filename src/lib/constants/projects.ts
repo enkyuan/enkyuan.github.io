@@ -4,16 +4,16 @@ export const projects = [
     dates: "Present",
     href: "https://kaji.build/",
     description:
-      "A dependency-free TypeScript library for controlling application actions triggered by agents, automations, or API callers.",
+      "Built a dependency-free TypeScript library for controlling application actions requested by AI agents, automations, and API clients.",
     achievements: [
       {
-        text: "Each action is a capability: a validated input schema, a permission check, an optional approval requirement, and the function that performs the work. Kaji runs these checks in order before allowing a side effect.",
+        text: "Designed an execution flow that validates input, checks permissions, and obtains any required approval before running an action.",
       },
       {
-        text: "A request identity combines the action, caller, and idempotency key. With an atomic store, repeated requests read or await the original result; reusing a key with different input never runs the action.",
+        text: "Implemented request deduplication so repeated calls return or await the original result. Shared storage with atomic claims extends this protection across processes and restarts.",
       },
       {
-        text: "Outcomes distinguish a confirmed failure from an unknown result, such as a refund whose reply was lost after the payment provider committed it. The application supplies identity, policy, approval handling, and durable storage.",
+        text: "Distinguished definite failures from uncertain outcomes. If a payment provider processes a refund but its response is lost, Kaji reports an unknown outcome so the application can investigate before retrying.",
       },
     ],
   },
@@ -22,16 +22,16 @@ export const projects = [
     dates: "Present",
     href: "https://github.com/hiyoriOS/kaze",
     description:
-      "A draft protocol and Rust reference implementation for admitting AI agents under terms set by the platform they access.",
+      "Designed a draft protocol for platforms to set terms for AI agent access, and built its Rust reference implementation.",
     achievements: [
       {
-        text: "The platform signs an Offer describing an action's requirements, price, limits, and permitted access path. The agent presents a mandate defining what its principal authorized, where that authority applies, and how much it may commit.",
+        text: "Defined signed offers for individual actions and delegated mandates specifying what an agent may do, where, and how much it may spend.",
       },
       {
-        text: "Web Bot Auth verifies the operator behind the request. Key-bound mandates connect the agent to its delegated authority; liability claims can name the accountable operator and attest its coverage.",
+        text: "Integrated Web Bot Auth to verify the operator behind a request, alongside checks of the agent's delegated authority.",
       },
       {
-        text: "A deterministic verifier checks the signed evidence without network access or a system clock, with the same core available as WebAssembly. Platforms retain replay tracking, quotas, and settlement, while payment and receipts reuse x402, MPP, and AP2 conventions.",
+        text: "Built deterministic verification functions with caller-supplied time and keys, requiring no network access during verification. The same implementation runs as WebAssembly.",
       },
     ],
   },

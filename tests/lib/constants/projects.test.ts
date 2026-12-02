@@ -43,9 +43,9 @@ test("explains Kaji's action boundary and Kaze's draft admission protocol", () =
   const kaji = projects.find((project) => project.name === "Kaji");
   const kaze = projects.find((project) => project.name === "Kaze");
   const copy = kaji.achievements.map((item) => item.text).join(" ");
-  expect(copy).toContain("permission check");
-  expect(copy).toContain("idempotency key");
-  expect(copy).toContain("unknown result");
+  expect(copy).toContain("checks permissions");
+  expect(copy).toContain("request deduplication");
+  expect(copy).toContain("unknown outcome");
   expect(copy).not.toContain("ReAct");
   expect(kaze.description).toContain("draft protocol");
   expect(kaze.href).toBe("https://github.com/hiyoriOS/kaze");
