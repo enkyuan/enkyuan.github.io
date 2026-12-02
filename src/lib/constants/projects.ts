@@ -13,7 +13,7 @@ export const projects = [
         text: "Implemented request deduplication so repeated calls return or await the original result. Shared storage with atomic claims extends this protection across processes and restarts.",
       },
       {
-        text: "Distinguished definite failures from uncertain outcomes. If a payment provider processes a refund but its response is lost, Kaji reports an unknown outcome so the application can investigate before retrying.",
+        text: "Distinguished definite failures from uncertain outcomes, e.g., if a payment provider processes a refund but its response is lost, Kaji reports an unknown outcome so the application can investigate before retrying.",
       },
     ],
   },
